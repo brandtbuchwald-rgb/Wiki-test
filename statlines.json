@@ -1,0 +1,40 @@
+[
+  {
+    "id": "sl_aspd",
+    "key": "aspdPct",
+    "minVal": 3,
+    "maxVal": 12,
+    "appliesTo": [
+      "helm",
+      "armor",
+      "gloves",
+      "boots",
+      "accessory"
+    ]
+  },
+  {
+    "id": "sl_eva",
+    "key": "evaPct",
+    "minVal": 2,
+    "maxVal": 10,
+    "appliesTo": [
+      "helm",
+      "armor",
+      "gloves",
+      "boots"
+    ]
+  },
+  {
+    "id": "sl_crit",
+    "key": "critPct",
+    "minVal": 1,
+    "maxVal": 8,
+    "appliesTo": [
+      "helm",
+      "armor",
+      "gloves",
+      "boots",
+      "accessory"
+    ]
+  }
+]

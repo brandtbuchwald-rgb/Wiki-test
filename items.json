@@ -1,0 +1,30 @@
+[
+  {
+    "id": "w_falchion",
+    "slot": "weapon",
+    "name": "Falchion",
+    "rarity": "epic",
+    "baseStats": {
+      "atk": 210,
+      "aspd": 0
+    }
+  },
+  {
+    "id": "h_guardcap",
+    "slot": "helm",
+    "name": "Guard Cap",
+    "rarity": "rare",
+    "baseStats": {
+      "def": 45
+    }
+  },
+  {
+    "id": "g_grip",
+    "slot": "gloves",
+    "name": "Firm Grip",
+    "rarity": "rare",
+    "baseStats": {
+      "crit": 3
+    }
+  }
+]

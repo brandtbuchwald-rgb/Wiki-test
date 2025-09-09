@@ -1,0 +1,16 @@
+[
+  {
+    "id": "daily_reset",
+    "name": "Daily Reset",
+    "type": "daily",
+    "startsAt": "00:00",
+    "endsAt": "00:10"
+  },
+  {
+    "id": "guild_war",
+    "name": "Guild War",
+    "type": "weekly",
+    "dayOfWeek": 6,
+    "startsAt": "18:00"
+  }
+]
